@@ -5,12 +5,13 @@ import "./App.css";
  * 2. 在 tsconfig.app.json 中配置 compilerOptions.paths，确保 TypeScript 和编辑器能识别该路径并提供提示。
  */
 // import Lesson2 from "@/lessons/02_grammar";
-import Lesson3 from "@/lessons/03_hooks_useState";
+// import Lesson3 from "@/lessons/03_hooks_useState";
+import Lesson4 from "@/lessons/04_hooks_useReducer";
 
 function App() {
   return (
     <div>
-      <Lesson3 />
+      <Lesson4 />
     </div>
   );
 }
