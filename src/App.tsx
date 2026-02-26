@@ -7,12 +7,13 @@ import "./App.css";
 // import Lesson2 from "@/lessons/02_grammar";
 // import Lesson3 from "@/lessons/03_hooks_useState";
 // import Lesson4 from "@/lessons/04_hooks_useReducer";
-import Lesson5 from "@/lessons/05_hooks_useImmer";
+// import Lesson5 from "@/lessons/05_hooks_useImmer";
+import Lesson6 from "@/lessons/06_hooks_useSyncExternalStore";
 
 function App() {
   return (
     <div>
-      <Lesson5 />
+      <Lesson6 />
     </div>
   );
 }
