@@ -8,12 +8,13 @@ import "./App.css";
 // import Lesson3 from "@/lessons/03_hooks_useState";
 // import Lesson4 from "@/lessons/04_hooks_useReducer";
 // import Lesson5 from "@/lessons/05_hooks_useImmer";
-import Lesson6 from "@/lessons/06_hooks_useSyncExternalStore";
+// import Lesson6 from "@/lessons/06_hooks_useSyncExternalStore";
+import Lesson7 from "@/lessons/07_hooks_useTransition";
 
 function App() {
   return (
     <div>
-      <Lesson6 />
+      <Lesson7 />
     </div>
   );
 }
