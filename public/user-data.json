@@ -1,0 +1,9 @@
+{
+  "user": {
+    "id": 101,
+    "name": "React 19 探索者",
+    "role": "高级前端工程师",
+    "bio": "专注于 React 并发渲染与异步组件研究。",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=explorer"
+  }
+}
