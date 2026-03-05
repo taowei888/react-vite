@@ -1,0 +1,55 @@
+.custom-card {
+  background: #1a1a1a;
+  border-radius: 8px;
+  border: 1px solid #333;
+  width: 300px;
+  margin: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.custom-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #222;
+  border-bottom: 1px solid #333;
+}
+
+.custom-card-header h4 {
+  margin: 0;
+  color: #fff;
+}
+
+.custom-card-body {
+  padding: 16px;
+  min-height: 80px;
+  color: #ccc;
+}
+
+.custom-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 16px;
+  border-top: 1px solid #333;
+}
+
+.btn-confirm {
+  background: #646cff;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: #888;
+  border: 1px solid #444;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
